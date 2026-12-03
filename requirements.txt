@@ -1,6 +1,11 @@
+ipykernel==6.30.1
 mediapipe==0.10.21
-numpy==1.26.4
-opencv-contrib-python==4.11.0.86
+moviepy==1.0.3
 pandas==2.3.3
+pickleshare==0.7.5
+pip==26.0.1
+pytubefix==11.2.1
+setuptools==80.9.0
+torchvision==0.23.0
 viser==1.1.1
-#Python 3.9.2
+wheel==0.45.1
