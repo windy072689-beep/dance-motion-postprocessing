@@ -1,0 +1,6 @@
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+pandas==2.3.3
+viser==1.1.1
+#Python 3.9.2
